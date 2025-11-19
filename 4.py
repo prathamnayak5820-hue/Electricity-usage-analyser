@@ -1,3 +1,4 @@
+print("Welcome to Electricity usage analyzer")
 
 
 n =[]
@@ -33,6 +34,8 @@ print(f"{maxi_month} has highest unit of {maxi} ")
 print(f"{mini_month} has lowest unit of {mini} ")
  
 for e in n:
-      count += i
-print(f"Total unit consumed this year is {count}")
+      count += e
+b = count / len(n)
+print(f"Total unit consumed this year is {b}")
+
 
